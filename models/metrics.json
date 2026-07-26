@@ -1,0 +1,8 @@
+{
+  "risk_classifier_auc": 0.9348,
+  "deviation_regressor_mae_pct_points": 1.4703,
+  "n_train_rows": 2160,
+  "n_test_rows": 540,
+  "n_events_train": 48,
+  "n_events_test": 12
+}
