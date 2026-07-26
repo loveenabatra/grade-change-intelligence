@@ -77,7 +77,7 @@ from_grade = current_row["from_grade"].values[0]
 to_grade = current_row["to_grade"].values[0]
 st.sidebar.markdown(f"**Transition:** `{from_grade}` → `{to_grade}`")
 
-st.title("📄 Grade Change Intelligence — Paper Making Process")
+st.title("📄 Grade Change Intelligence - Paper Making Process")
 st.caption(
     "AI decision-support layer on top of Honeywell QCS MD Control: predicts Basis Weight "
     "risk during grade changes, recommends setpoints, explains why, and learns from operator feedback."
